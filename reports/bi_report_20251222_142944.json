@@ -1,0 +1,46 @@
+{
+  "report_id": "bi_report_20251222_142944",
+  "type": "executive",
+  "generated": "2025-12-22T14:29:44.520370",
+  "data_source": "sample_sales_data.csv",
+  "sections": [
+    {
+      "section": "data_overview",
+      "title": "نظرة عامة على البيانات",
+      "content": {
+        "rows": 100,
+        "columns": 4,
+        "column_names": [
+          "date",
+          "sales",
+          "customers",
+          "region"
+        ],
+        "data_types": {
+          "date": "object",
+          "sales": "int64",
+          "customers": "int64",
+          "region": "object"
+        },
+        "missing_values": {
+          "date": 0,
+          "sales": 0,
+          "customers": 0,
+          "region": 0
+        }
+      }
+    },
+    {
+      "section": "kpis",
+      "title": "مؤشرات الأداء الرئيسية",
+      "content": {
+        "total_sales": {
+          "value": 289626.0,
+          "unit": "$",
+          "target": null,
+          "status": "unknown"
+        }
+      }
+    }
+  ]
+}
