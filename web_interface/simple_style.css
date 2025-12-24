@@ -1,0 +1,25 @@
+﻿/* تصميم MARKO البسيط والآمن */
+.stApp {
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+h1, h2, h3 {
+    color: #00ff88 !important;
+}
+
+.stButton > button {
+    background-color: #1a1a1a;
+    color: #00ff88 !important;
+    border: 1px solid #00ff88;
+    border-radius: 8px;
+}
+
+.css-1d391kg {
+    background-color: #121212 !important;
+}
+
+.css-1r6slb0 {
+    background-color: #1e1e1e !important;
+    border-radius: 10px;
+}

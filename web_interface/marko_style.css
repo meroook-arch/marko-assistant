@@ -1,0 +1,103 @@
+﻿/* ===== تصميم MARKO الاحترافي ===== */
+
+/* الألوان الرئيسية: أسود، أخضر، رمادي */
+:root {
+    --marko-black: #121212;
+    --marko-dark-gray: #1e1e1e;
+    --marko-gray: #2d2d2d;
+    --marko-light-gray: #3a3a3a;
+    --marko-green: #00ff88;
+    --marko-dark-green: #00cc6a;
+    --marko-accent: #6c63ff;
+    --marko-white: #f0f0f0;
+}
+
+/* الخلفية العامة */
+.stApp {
+    background: linear-gradient(135deg, var(--marko-black) 0%, var(--marko-dark-gray) 100%);
+    color: var(--marko-white);
+}
+
+/* العناوين */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--marko-green) !important;
+    font-weight: 700;
+    background: linear-gradient(90deg, var(--marko-green), var(--marko-dark-green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* الأزرار */
+.stButton > button {
+    background: linear-gradient(90deg, var(--marko-gray), var(--marko-light-gray));
+    color: var(--marko-green) !important;
+    border: 2px solid var(--marko-green);
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(90deg, var(--marko-green), var(--marko-dark-green));
+    color: var(--marko-black) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 255, 136, 0.3);
+}
+
+/* الشريط الجانبي */
+.css-1d391kg {
+    background-color: var(--marko-dark-gray) !important;
+    border-right: 2px solid var(--marko-green);
+}
+
+/* الكروت والمربعات */
+.css-1r6slb0, .css-12ttj6m, .css-1hynsf2 {
+    background-color: var(--marko-gray) !important;
+    border: 1px solid var(--marko-light-gray);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 10px 0;
+}
+
+/* الجداول */
+.stDataFrame {
+    background-color: var(--marko-dark-gray) !important;
+    border: 1px solid var(--marko-light-gray);
+    border-radius: 8px;
+}
+
+/* الرسوم البيانية */
+.js-plotly-plot {
+    background-color: var(--marko-dark-gray) !important;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* أشرطة التقدم */
+.stProgress > div > div > div {
+    background-color: var(--marko-green) !important;
+}
+
+/* النصوص المميزة */
+.stAlert {
+    background-color: rgba(0, 255, 136, 0.1) !important;
+    border: 1px solid var(--marko-green);
+    border-radius: 10px;
+}
+
+/* التبويبات */
+.stTabs [data-baseweb="tab-list"] {
+    background-color: var(--marko-dark-gray) !important;
+    border-radius: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: var(--marko-white) !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: var(--marko-green) !important;
+    color: var(--marko-black) !important;
+}

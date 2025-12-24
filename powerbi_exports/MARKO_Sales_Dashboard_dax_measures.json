@@ -1,0 +1,54 @@
+{
+  "basic_measures": [
+    {
+      "name": "Total Sales",
+      "expression": "SUM('Table'[Sales])",
+      "description": "مجموع Sales"
+    },
+    {
+      "name": "Average Sales",
+      "expression": "AVERAGE('Table'[Sales])",
+      "description": "متوسط Sales"
+    },
+    {
+      "name": "Maximum Sales",
+      "expression": "MAX('Table'[Sales])",
+      "description": "أقصى قيمة لـ Sales"
+    },
+    {
+      "name": "Total Profit",
+      "expression": "SUM('Table'[Profit])",
+      "description": "مجموع Profit"
+    },
+    {
+      "name": "Average Profit",
+      "expression": "AVERAGE('Table'[Profit])",
+      "description": "متوسط Profit"
+    },
+    {
+      "name": "Maximum Profit",
+      "expression": "MAX('Table'[Profit])",
+      "description": "أقصى قيمة لـ Profit"
+    }
+  ],
+  "time_intelligence": [
+    {
+      "name": "YTD Sales",
+      "expression": "TOTALYTD(SUM('Table'[Sales]), 'Table'[Date])",
+      "description": "المبيعات منذ بداية السنة"
+    },
+    {
+      "name": "Previous Month",
+      "expression": "CALCULATE(SUM('Table'[Sales]), PREVIOUSMONTH('Table'[Date]))",
+      "description": "المبيعات الشهر السابق"
+    }
+  ],
+  "custom_measures": [
+    {
+      "name": "Profit Margin %",
+      "expression": "DIVIDE(SUM('Table'[Profit]), SUM('Table'[Sales]), 0)",
+      "format": "percentage",
+      "description": "هامش الربح كنسبة مئوية"
+    }
+  ]
+}

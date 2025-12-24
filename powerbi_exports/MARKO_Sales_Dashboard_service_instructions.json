@@ -1,0 +1,11 @@
+{
+  "status": "manual_upload_required",
+  "dataset_name": "MARKO_Sales_Dashboard",
+  "data_file": "powerbi_export_MARKO_Sales_Dashboard_20251222_163939.csv",
+  "upload_instructions": [
+    "1. Open Power BI Service (https://app.powerbi.com)",
+    "2. Create new dataset and upload: powerbi_export_MARKO_Sales_Dashboard_20251222_163939.csv",
+    "3. Use Power BI Desktop for advanced modeling",
+    "4. Publish report to Power BI Service"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿MARKO COMPREHENSIVE ANALYSIS REPORT - ALL ROWS
+==============================================
+Generated: 2025-12-23 19:36:35
+File: cleaned_20251223_193628.csv
+Total Rows: 5
+Total Columns: 5
+Language: en
+
+COLUMN ANALYSIS:
+  • Name : Unique=2, Empty=0 (0%)
+  • Age : Unique=5, Empty=0 (0%)
+  • Department : Unique=3, Empty=0 (0%)
+  • Salary : Unique=5, Empty=0 (0%)
+  • JoinDate : Unique=5, Empty=0 (0%)
+
+ANALYSIS COMPLETED SUCCESSFULLY

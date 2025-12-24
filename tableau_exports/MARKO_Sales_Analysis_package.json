@@ -1,0 +1,23 @@
+{
+  "project": "MARKO_Sales_Analysis",
+  "created": "2025-12-22T16:35:21.797332",
+  "files": [
+    {
+      "type": "data",
+      "file": "tableau_exports\\MARKO_Sales_Analysis_data.csv"
+    },
+    {
+      "type": "workbook",
+      "file": "tableau_exports\\MARKO_Sales_Analysis_20251222_163521.twb"
+    },
+    {
+      "type": "datasource",
+      "file": "tableau_exports\\MARKO_Sales_Analysis_20251222_163521.tds"
+    },
+    {
+      "type": "hyper",
+      "file": "tableau_exports\\MARKO_Sales_Analysis_20251222_163521.hyper"
+    }
+  ],
+  "instructions": "Open in Tableau Desktop"
+}

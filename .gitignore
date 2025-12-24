@@ -1,79 +1,14 @@
-﻿# ============ Python ============
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# ============ Virtual Environments ============
+﻿# Python environment
+marko_env/
 venv/
-.venv/
-env/
-ENV/
-env.bak/
-venv.bak/
-pythonenv*
+__pycache__/
+*.pyc
 
-# ============ Large Files & Binaries ============
-*.pyd
-*.dll
-*.so
-*.jar
-*.whl
-*.bin
-*.pth
-*.safetensors
-*.gguf
-*.onnx
-*.h5
-*.hdf5
-*.feather
-*.parquet
-
-# ============ Data Files ============
-*.db
-*.sqlite
-*.sqlite3
-*.mdb
-*.accdb
-*.csv
-*.xlsx
-*.xls
-*.pdf
-
-# ============ System ============
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# ============ Logs & Outputs ============
-logs/
-backups/
-exports/
-reports/
-charts/
+# Local Data & Archives (Don't upload client data)
+Archive_Safety/
+data/cleaned/
 *.log
-*.tmp
-*.temp
-*.bak
+
+# Windows System files
+desktop.ini
+Thumbs.db

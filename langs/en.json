@@ -1,0 +1,16 @@
+﻿{
+    "error":  "Error",
+    "app_title":  "MARKO - Intelligent Data Analysis System",
+    "exit":  "Exit System",
+    "bi_tools":  "Business Intelligence Tools",
+    "success":  "Success",
+    "welcome":  "Welcome to Intelligent Data Analysis System",
+    "ready":  "Ready for operations",
+    "upload":  "Upload File",
+    "language":  "English",
+    "ai":  "AI Assistant",
+    "clean":  "Clean Data",
+    "analyze":  "Analyze Data",
+    "dashboard":  "Dashboard",
+    "processing":  "Processing..."
+}

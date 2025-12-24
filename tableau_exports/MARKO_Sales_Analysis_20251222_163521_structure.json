@@ -1,0 +1,44 @@
+{
+  "datasource": {
+    "name": "MARKO_Sales_Analysis",
+    "version": "2021.3",
+    "connection": {
+      "class": "excel",
+      "dbname": "MARKO_Sales_Analysis.xlsx",
+      "schema": "public"
+    },
+    "columns": [
+      {
+        "name": "Date",
+        "datatype": "datetime",
+        "hidden": "false",
+        "caption": "Date"
+      },
+      {
+        "name": "Sales",
+        "datatype": "integer",
+        "hidden": "false",
+        "caption": "Sales"
+      },
+      {
+        "name": "Profit",
+        "datatype": "integer",
+        "hidden": "false",
+        "caption": "Profit"
+      },
+      {
+        "name": "Region",
+        "datatype": "string",
+        "hidden": "false",
+        "caption": "Region"
+      },
+      {
+        "name": "Product",
+        "datatype": "string",
+        "hidden": "false",
+        "caption": "Product"
+      }
+    ],
+    "metadata-records": []
+  }
+}

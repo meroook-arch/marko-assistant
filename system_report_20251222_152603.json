@@ -1,0 +1,46 @@
+{
+  "system_name": "MARKO Hybrid Intelligence System",
+  "version": "2.0.0",
+  "created": "2025-12-22T15:26:02.576126",
+  "last_updated": "2025-12-22T15:26:03.392157",
+  "components": {
+    "agent": "MARKO Hybrid Agent",
+    "assistant": "MARKO Executive Assistant"
+  },
+  "tools_status": {
+    "sql": {
+      "status": "available",
+      "version": "SQLite3"
+    },
+    "python": {
+      "status": "available",
+      "version": "3.11.0"
+    },
+    "tableau": {
+      "status": "simulated",
+      "note": "Tableau integration available"
+    },
+    "powerbi": {
+      "status": "simulated",
+      "note": "Power BI integration available"
+    },
+    "r": {
+      "status": "simulated",
+      "note": "R integration simulated"
+    },
+    "excel": {
+      "status": "available",
+      "version": "2.0.3"
+    },
+    "ollama": {
+      "status": "available",
+      "version": "ollama version is 0.13.5"
+    },
+    "github": {
+      "status": "available",
+      "version": "git version 2.52.0.windows.1"
+    }
+  },
+  "memory_file": "memory_db/agent_memory.json",
+  "ollama_model": "llama3.1:8b"
+}

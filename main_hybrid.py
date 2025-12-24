@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from agent_layer.agent_core import MARKOAgent
 from assistant_layer.assistant_core import MARKOAssistant
+from tools_layer.multilingual_system import BilingualSystem, MarketingAgent
 
 class MARKOHybridSystem:
     """النظام الهجين المتكامل (Agent + Assistant + Tools)"""
@@ -46,6 +47,12 @@ class MARKOHybridSystem:
         self.check_tools()
         
         print("✅ All components initialized")
+
+        # 4. نظام اللغات المزدوجة والتسويق
+        print("  🌍 Loading Multilingual System...")
+        from tools_layer.multilingual_system import BilingualSystem, MarketingAgent
+        self.language_system = BilingualSystem()
+        self.marketing_agent = MarketingAgent(self.language_system)
     
     def check_tools(self):
         """التحقق من الأدوات المتاحة"""
@@ -126,6 +133,12 @@ class MARKOHybridSystem:
         except:
             return {"status": "unavailable", "reason": "Git not found"}
     
+        # 4. نظام اللغات المزدوجة والتسويق
+        print("  🌍 Loading Multilingual System...")
+        self.language_system = BilingualSystem()
+        self.marketing_agent = MarketingAgent(self.language_system)
+        print("  🎯 Marketing Agent ready")
+        
     def show_system_status(self):
         """عرض حالة النظام"""
         print("\n📊 SYSTEM STATUS:")
@@ -268,3 +281,5 @@ if __name__ == "__main__":
         print("Please check your installation and try again.")
     
     print("\n🌟 MARKO Hybrid System shutdown complete.")
+
+# ========== إضافة نظام اللغات المزدوجة ==========

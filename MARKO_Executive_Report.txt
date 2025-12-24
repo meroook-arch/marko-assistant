@@ -1,0 +1,26 @@
+=== MARKO EXECUTIVE BUSINESS REPORT ===
+
+Total Revenue: 1,895,579.80
+Total Profit: 1,475,629.80
+Total Outstanding Debt: 62,781.00
+
+--- TOP DEBTORS ---
+      Patient Name   Due Payment Method
+70      Manav Jain  3716           Card
+111     Uday Singh  2775           Cash
+296    Avani Yadav  8935           Cash
+329  Sandeep Gupta  2509            UPI
+412   Aarav Sharma  1328            UPI
+569   Heena Kumari  3963           Cash
+588     Om Prakash  2966            UPI
+684   Advait Singh  5821            UPI
+719    Diya Sharma  4756            UPI
+722    Samar Patel  3689           Card
+754   Dinesh Verma  9201           Cash
+757  Akshara Singh  6891            UPI
+766     Ritu Singh  2472           Cash
+
+--- DOCTOR PROFITABILITY ---
+Consulted By
+Dr. Kajal    1336211.2
+Dr. Karan     139418.6

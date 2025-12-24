@@ -1,0 +1,23 @@
+{
+  "project": "MARKO_Sales_Dashboard",
+  "created": "2025-12-22T16:39:39.379148",
+  "files": [
+    {
+      "type": "report",
+      "file": "powerbi_exports\\MARKO_Sales_Dashboard_20251222_163939.pbix"
+    },
+    {
+      "type": "template",
+      "file": "powerbi_exports\\MARKO_Sales_Dashboard_20251222_163939.pbit"
+    },
+    {
+      "type": "dax",
+      "file": "powerbi_exports\\MARKO_Sales_Dashboard_dax_measures.json"
+    },
+    {
+      "type": "service_info",
+      "file": "powerbi_exports\\MARKO_Sales_Dashboard_service_instructions.json"
+    }
+  ],
+  "instructions": "Open .pbix file with Power BI Desktop"
+}

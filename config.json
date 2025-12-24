@@ -1,0 +1,10 @@
+﻿{
+    "data_path":  "C:\\MARKO\\data",
+    "export_path":  "C:\\MARKO\\exports",
+    "language":  "en",
+    "theme":  "dark",
+    "available_languages":  [
+                                "ar",
+                                "en"
+                            ]
+}

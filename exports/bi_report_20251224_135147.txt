@@ -1,0 +1,15 @@
+﻿MARKO BI EXPORT REPORT
+======================
+Date: 2025-12-24 13:51:47
+Source File: cleaned_20251224_135027.csv
+Successful Exports: 6/6
+
+Tools exported to:
+powerbi
+tableau
+sql
+r_analysis
+visualizations
+ai_models
+
+Location: C:\MARKO\exports\
